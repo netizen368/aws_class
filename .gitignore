@@ -35,3 +35,9 @@ java_jik/.gitignore
 *.pkl
 *.bin
 __pycache__/
+
+# 큰 파일/설치 프로그램 (GitHub 100MB 제한)
+*.mov
+ide/
+jee-2025-09/
+workspace/.metadata/
